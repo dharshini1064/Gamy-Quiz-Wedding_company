@@ -20,7 +20,7 @@ export default function AnswerOption({ option, index, isSelected, onSelect, ques
       }`}
       whileHover={{ scale: 1.01, y: -2 }}
       whileTap={{ scale: 0.99 }}
-      aria-label={`Answer option ${index + 1}: ${option}`}
+      aria-label={`Question ${questionNumber}, Answer option ${index + 1}: ${option}`}
       aria-pressed={isSelected}
     >
       <span className="font-medium text-base">{option}</span>
