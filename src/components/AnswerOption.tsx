@@ -15,10 +15,10 @@ export default function AnswerOption({ option, index, isSelected, onSelect, ques
       onClick={onSelect}
       className={`w-full text-left px-6 py-4 rounded-xl mb-3 transition-all duration-200 border ${
         isSelected
-          ? 'bg-quiz-blue-DEFAULT text-white shadow-md border-quiz-blue-DEFAULT'
+          ? 'bg-[#4A90E2] text-white shadow-md border-[#4A90E2] hover:bg-[#4A90E2] hover:text-white'
           : 'bg-white text-quiz-blue-dark hover:bg-quiz-blue-light hover:shadow-sm border-quiz-blue-light'
       }`}
-      whileHover={{ scale: 1.01, y: -2 }}
+      whileHover={isSelected ? {} : { scale: 1.01, y: -2 }}
       whileTap={{ scale: 0.99 }}
       aria-label={`Question ${questionNumber}, Answer option ${index + 1}: ${option}`}
       aria-pressed={isSelected}
